@@ -85,7 +85,7 @@ const Navbar = () => {
   }, []);
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-brand-950/40 bg-gradient-to-r from-brand-900 via-brand-800 to-brand-700 shadow-lg">
+    <nav className="sticky top-0 z-50 w-full border-b border-brand-600/40 bg-gradient-to-r from-brand-700 via-brand-600 to-brand-500 shadow-lg">
 
       {/* =========================================
           NAVBAR MAIN
