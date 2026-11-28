@@ -195,7 +195,7 @@ function HeroMockup() {
 
 export default function Home() {
   return (
-    <div className="bg-white text-slate-800">
+    <div className="home-page bg-white text-slate-800">
       {/* ============================ HERO ============================ */}
       <section className="relative overflow-hidden bg-brand-radial">
         <div className="bg-grid-faint pointer-events-none absolute inset-0" aria-hidden="true" />
