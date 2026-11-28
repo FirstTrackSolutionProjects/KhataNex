@@ -214,12 +214,6 @@ html.dark {
   color: #f1f5f9;
 }
 
-/* Keep the public home page dark mode softer than dashboard surfaces. */
-.dark .home-page.bg-white,
-.dark .home-page > section.bg-white {
-  background-color: #202d45 !important;
-}
-
 .dark header {
   background-color: #151f32 !important;
   border-color: #1e293b !important;
